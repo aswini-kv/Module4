@@ -22,7 +22,9 @@ print(merged_dict)
 ```
 
 ## Output
+```
 {'a': 1, 'b': 3, 'c': 4}
+```
 
 ## Result
 Successfully wrote a Python program that merges **two dictionaries** and combines their key-value pairs.
